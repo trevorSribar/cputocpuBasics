@@ -1,0 +1,17 @@
+[
+   {
+      "directory" : "C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1\" -I\"C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/device\" -I\"C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/\" -I\"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DRAM -DDEBUG -DCPU1 -xc",
+      "file"      : "C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/device/device.c"
+   },
+   {
+      "directory" : "C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1\" -I\"C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/device\" -I\"C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/\" -I\"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DRAM -DDEBUG -DCPU1",
+      "file"      : "C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/device/f28p65x_codestartbranch.asm"
+   },
+   {
+      "directory" : "C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1\" -I\"C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/device\" -I\"C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/\" -I\"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DRAM -DDEBUG -DCPU1 -xc",
+      "file"      : "C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x1/ipc_ex1_basic_c28x1.c"
+   }
+]

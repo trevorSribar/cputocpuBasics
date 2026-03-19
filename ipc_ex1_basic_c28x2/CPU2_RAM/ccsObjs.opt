@@ -1,0 +1,7 @@
+"./ipc_driver2.obj"
+"./ipc_ex1_basic_c28x2.obj"
+"./device/device.obj"
+"./device/f28p65x_codestartbranch.obj"
+"../28p65x_generic_ram_lnk_cpu2.cmd"
+"C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/ccs/Debug/driverlib.lib"
+-llibc.a

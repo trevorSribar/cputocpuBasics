@@ -1,0 +1,35 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ipc_ex1_basic_c28x2",
+      "type": "ccs-debug",
+      "request": "launch",
+      "projectInfo": {
+        "name": "ipc_ex1_basic_c28x2",
+        "resourceId": "/ipc_ex1_basic_c28x2"
+      },
+      "launchSettings": {
+        "coresToLoadForProjectLaunch": [
+          "C28xx_CPU2"
+        ]
+      }
+    },
+    {
+      "name": "ipc_ex1_basic_c28x1",
+      "type": "ccs-debug",
+      "request": "launch",
+      "projectInfo": {
+        "name": "ipc_ex1_basic_c28x1",
+        "resourceId": "/ipc_ex1_basic_c28x1"
+      },
+      "launchSettings": {
+        "coresToLoadForProjectLaunch": [
+          "C28xx_CPU1"
+        ]
+      }
+    }
+  ]
+}
