@@ -85,7 +85,7 @@ void main(void)
 
     // Send a message without message queue
     // Length of the data to be read is passed as data.
-    IPC_sendCommand(IPC_CPU2_L_CPU1_R, IPC_FLAG0, IPC_ADDR_CORRECTION_ENABLE, IPC_CMD_READ_MEM, (uint32_t)readData, 10);
+    IPC_sendCommand(IPC_CPU1_L_CPU2_R, IPC_FLAG0, IPC_ADDR_CORRECTION_ENABLE, IPC_CMD_READ_MEM, (uint32_t)readData, 10);
 
     // Wait for acknowledgment
     IPC_waitForAck(IPC_CPU1_L_CPU2_R, IPC_FLAG0);
