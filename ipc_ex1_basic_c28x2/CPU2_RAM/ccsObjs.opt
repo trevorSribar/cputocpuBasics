@@ -1,4 +1,3 @@
-"./ipc_driver2.obj"
 "./ipc_ex1_basic_c28x2.obj"
 "./device/device.obj"
 "./device/f28p65x_codestartbranch.obj"

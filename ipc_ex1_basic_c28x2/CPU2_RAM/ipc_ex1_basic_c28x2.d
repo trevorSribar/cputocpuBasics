@@ -4,17 +4,17 @@ ipc_ex1_basic_c28x2.obj: ../ipc_ex1_basic_c28x2.c
 ipc_ex1_basic_c28x2.obj: C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x2/device/driverlib.h
 ipc_ex1_basic_c28x2.obj: C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/inc/hw_memmap.h
 ipc_ex1_basic_c28x2.obj: C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/adc.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/stdbool.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/_ti_config.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/linkage.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/stdint.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/_stdint40.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/sys/stdint.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/sys/cdefs.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/sys/_types.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/machine/_types.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/machine/_stdint.h
-ipc_ex1_basic_c28x2.obj: C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/sys/_stdint.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/stdbool.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/_ti_config.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/linkage.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/stdint.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/_stdint40.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/sys/stdint.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/sys/cdefs.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/sys/_types.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/machine/_types.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/machine/_stdint.h
+ipc_ex1_basic_c28x2.obj: C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/sys/_stdint.h
 ipc_ex1_basic_c28x2.obj: C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/inc/hw_adc.h
 ipc_ex1_basic_c28x2.obj: C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/inc/hw_asysctl.h
 ipc_ex1_basic_c28x2.obj: C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/inc/hw_sysctl.h
@@ -116,6 +116,7 @@ ipc_ex1_basic_c28x2.obj: C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driv
 ipc_ex1_basic_c28x2.obj: C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/usb.h
 ipc_ex1_basic_c28x2.obj: C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/version.h
 ipc_ex1_basic_c28x2.obj: C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x2/device/device.h
+ipc_ex1_basic_c28x2.obj: ../ipc_driver2.h
 
 ../ipc_ex1_basic_c28x2.c:
 
@@ -125,27 +126,27 @@ C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/inc/hw_memmap.h:
 
 C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/adc.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/stdbool.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/stdbool.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/_ti_config.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/_ti_config.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/linkage.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/linkage.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/stdint.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/stdint.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/_stdint40.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/_stdint40.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/sys/stdint.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/sys/stdint.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/sys/cdefs.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/sys/cdefs.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/sys/_types.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/sys/_types.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/machine/_types.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/machine/_types.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/machine/_stdint.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/machine/_stdint.h:
 
-C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include/sys/_stdint.h:
+C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include/sys/_stdint.h:
 
 C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/inc/hw_adc.h:
 
@@ -348,4 +349,6 @@ C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/usb.h:
 C:/ti/c2000/C2000Ware_6_00_01_00/driverlib/f28p65x/driverlib/version.h:
 
 C:/ti/WA-SharedMemDefault/ipc_ex1_basic_c28x2/device/device.h:
+
+../ipc_driver2.h:
 

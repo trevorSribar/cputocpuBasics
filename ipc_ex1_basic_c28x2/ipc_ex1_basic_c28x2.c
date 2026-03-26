@@ -12,6 +12,7 @@
 // Included Files
 #include "driverlib.h"
 #include "device.h"
+#include "ipc_driver2.h"
 
 // Defines
 #define IPC_CMD_READ_MEM   0x1001
@@ -26,6 +27,7 @@ __interrupt void IPC_ISR0();
 // globals
 uint8_t interrupt_run_2;
 uint32_t whileLoop_incs;
+float32_t readSpeed;
 
 // Main
 void main(void)
@@ -53,6 +55,7 @@ void main(void)
     //
     while(1){
         whileLoop_incs++;
+        ipc_readMotorInfo(&readSpeed);
     }
 }
 

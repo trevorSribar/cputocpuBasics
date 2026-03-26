@@ -1,7 +1,7 @@
 ******************************************************************************
-             TMS320C2000 Linker PC v22.6.2                     
+             TMS320C2000 Linker PC v25.11.0                    
 ******************************************************************************
->> Linked Thu Mar 19 16:03:19 2026
+>> Linked Thu Mar 26 08:57:59 2026
 
 OUTPUT FILE NAME:   <ipc_ex1_basic_c28x2.out>
 ENTRY POINT SYMBOL: "code_start"  address: 00000000
@@ -23,7 +23,7 @@ MEMORY CONFIGURATION
   RAMGS1                00012000   00002000  00000000  00002000  RWIX
   RAMGS2                00014000   00002000  00000000  00002000  RWIX
   RAMGS3                00016000   00002000  00000000  00002000  RWIX
-  RAMGS4                00018000   00002000  000005cc  00001a34  RWIX
+  RAMGS4                00018000   00002000  0000061f  000019e1  RWIX
   CPU1TOCPU2RAM         0003a000   00000400  00000088  00000378  RWIX
   CPU2TOCPU1RAM         0003b000   00000400  00000088  00000378  RWIX
   CANA_MSG_RAM          00049000   00000800  00000000  00000800  RWIX
@@ -47,7 +47,7 @@ codestart
                   000001c2    00000004     (.cinit..bss.load) [load image, compression = zero_init]
                   000001c6    00000008     (__TI_cinit_table)
 
-.text      0    00018000    0000052e     
+.text      0    00018000    0000057f     
                   00018000    00000192     device.obj (.text:Device_enableAllPeripherals)
                   00018192    00000082     ipc_ex1_basic_c28x2.obj (.text:IPC_ISR0)
                   00018214    0000004a     driverlib.lib : ipc.obj (.text:IPC_readCommand)
@@ -55,59 +55,61 @@ codestart
                   0001829b    00000037                   : interrupt.obj (.text:Interrupt_enable)
                   000182d2    0000002e     rts2800_fpu64_eabi.lib : copy_decompress_lzss.c.obj (.text:decompress:lzss)
                   00018300    0000002b                            : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit)
-                  0001832b    00000029                            : exit.c.obj (.text)
-                  00018354    00000025     ipc_ex1_basic_c28x2.obj (.text:main)
-                  00018379    00000021     driverlib.lib : ipc.obj (.text:IPC_registerInterrupt)
-                  0001839a    0000001e                   : interrupt.obj (.text:Interrupt_initVectorTable)
-                  000183b8    0000001d     rts2800_fpu64_eabi.lib : memcpy.c.obj (.text)
-                  000183d5    00000019                            : boot28.asm.obj (.text)
-                  000183ee    00000017     device.obj (.text:SysCtl_enablePeripheral)
-                  00018405    00000016     driverlib.lib : interrupt.obj (.text:Interrupt_defaultHandler)
-                  0001841b    00000014     ipc_ex1_basic_c28x2.obj (.text:IPC_waitForAck)
-                  0001842f    00000013     ipc_ex1_basic_c28x2.obj (.text:IPC_sync)
-                  00018442    00000012     ipc_ex1_basic_c28x2.obj (.text:IPC_waitForFlag)
-                  00018454    0000000f     ipc_ex1_basic_c28x2.obj (.text:IPC_ackFlagRtoL)
-                  00018463    0000000f     ipc_ex1_basic_c28x2.obj (.text:IPC_clearFlagLtoR)
-                  00018472    0000000f     ipc_ex1_basic_c28x2.obj (.text:IPC_sendResponse)
-                  00018481    0000000f     ipc_ex1_basic_c28x2.obj (.text:IPC_setFlagLtoR)
-                  00018490    0000000f     driverlib.lib : ipc.obj (.text:Interrupt_register)
-                  0001849f    0000000f                   : ipc.obj (.text:Interrupt_unregister)
-                  000184ae    0000000d                   : interrupt.obj (.text:Interrupt_disableGlobal)
-                  000184bb    0000000d                   : interrupt.obj (.text:Interrupt_enableGlobal)
-                  000184c8    0000000d     rts2800_fpu64_eabi.lib : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init_nomemset)
-                  000184d5    0000000c                            : args_main.c.obj (.text)
-                  000184e1    0000000b     device.obj (.text:SysCtl_disableWatchdog)
-                  000184ec    0000000a     driverlib.lib : interrupt.obj (.text:Interrupt_illegalOperationHandler)
-                  000184f6    0000000a                   : interrupt.obj (.text:Interrupt_nmiHandler)
-                  00018500    00000009     rts2800_fpu64_eabi.lib : _lock.c.obj (.text)
-                  00018509    00000008                            : copy_decompress_none.c.obj (.text:decompress:none)
-                  00018511    00000008     f28p65x_codestartbranch.obj (.text)
-                  00018519    00000007     device.obj (.text:__error__)
-                  00018520    00000006     ipc_ex1_basic_c28x2.obj (.text:Interrupt_clearACKGroup)
-                  00018526    00000005     device.obj (.text:Device_init)
-                  0001852b    00000002     rts2800_fpu64_eabi.lib : pre_init.c.obj (.text)
-                  0001852d    00000001                            : startup.c.obj (.text)
+                  0001832b    0000002b     ipc_ex1_basic_c28x2.obj (.text:ipc_readMotorInfo)
+                  00018356    00000029     ipc_ex1_basic_c28x2.obj (.text:main)
+                  0001837f    00000029     rts2800_fpu64_eabi.lib : exit.c.obj (.text)
+                  000183a8    00000021     driverlib.lib : ipc.obj (.text:IPC_registerInterrupt)
+                  000183c9    00000020     rts2800_fpu64_eabi.lib : memcpy.c.obj (.text)
+                  000183e9    0000001e     driverlib.lib : interrupt.obj (.text:Interrupt_initVectorTable)
+                  00018407    00000019     ipc_ex1_basic_c28x2.obj (.text:IPC_isFlagBusyRtoL)
+                  00018420    00000019     rts2800_fpu64_eabi.lib : boot28.asm.obj (.text)
+                  00018439    00000017     device.obj (.text:SysCtl_enablePeripheral)
+                  00018450    00000016     driverlib.lib : interrupt.obj (.text:Interrupt_defaultHandler)
+                  00018466    00000014     ipc_ex1_basic_c28x2.obj (.text:IPC_waitForAck)
+                  0001847a    00000013     ipc_ex1_basic_c28x2.obj (.text:IPC_sync)
+                  0001848d    00000012     ipc_ex1_basic_c28x2.obj (.text:IPC_waitForFlag)
+                  0001849f    00000012     rts2800_fpu64_eabi.lib : args_main.c.obj (.text)
+                  000184b1    0000000f     ipc_ex1_basic_c28x2.obj (.text:IPC_ackFlagRtoL)
+                  000184c0    0000000f     ipc_ex1_basic_c28x2.obj (.text:IPC_clearFlagLtoR)
+                  000184cf    0000000f     ipc_ex1_basic_c28x2.obj (.text:IPC_sendResponse)
+                  000184de    0000000f     ipc_ex1_basic_c28x2.obj (.text:IPC_setFlagLtoR)
+                  000184ed    0000000f     driverlib.lib : ipc.obj (.text:Interrupt_register)
+                  000184fc    0000000f                   : ipc.obj (.text:Interrupt_unregister)
+                  0001850b    0000000d                   : interrupt.obj (.text:Interrupt_disableGlobal)
+                  00018518    0000000d                   : interrupt.obj (.text:Interrupt_enableGlobal)
+                  00018525    0000000d     rts2800_fpu64_eabi.lib : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init_nomemset)
+                  00018532    0000000b     device.obj (.text:SysCtl_disableWatchdog)
+                  0001853d    0000000a     driverlib.lib : interrupt.obj (.text:Interrupt_illegalOperationHandler)
+                  00018547    0000000a                   : interrupt.obj (.text:Interrupt_nmiHandler)
+                  00018551    00000009     rts2800_fpu64_eabi.lib : _lock.c.obj (.text)
+                  0001855a    00000008                            : copy_decompress_none.c.obj (.text:decompress:none)
+                  00018562    00000008     f28p65x_codestartbranch.obj (.text)
+                  0001856a    00000007     device.obj (.text:__error__)
+                  00018571    00000006     ipc_ex1_basic_c28x2.obj (.text:Interrupt_clearACKGroup)
+                  00018577    00000005     device.obj (.text:Device_init)
+                  0001857c    00000002     rts2800_fpu64_eabi.lib : pre_init.c.obj (.text)
+                  0001857e    00000001                            : startup.c.obj (.text)
 
 .reset     0    003fffc0    00000000     DSECT
 
 .stack     0    00000400    000003f8     UNINITIALIZED
                   00000400    000003f8     --HOLE--
 
-.bss       0    000185c8    00000004     UNINITIALIZED
-                  000185c8    00000004     ipc_ex1_basic_c28x2.obj (.bss)
+.bss       0    0001861a    00000006     UNINITIALIZED
+                  0001861a    00000006     ipc_ex1_basic_c28x2.obj (.bss)
 
 .init_array 
 *          0    000001b1    00000000     UNINITIALIZED
 
-.const     0    0001852e    00000090     
-                  0001852e    0000004b     driverlib.lib : ipc.obj (.const:.string)
-                  00018579    00000001     --HOLE-- [fill = 0]
-                  0001857a    00000044                   : ipc.obj (.const:IPC_Instance)
+.const     0    00018580    00000090     
+                  00018580    0000004b     driverlib.lib : ipc.obj (.const:.string)
+                  000185cb    00000001     --HOLE-- [fill = 0]
+                  000185cc    00000044                   : ipc.obj (.const:IPC_Instance)
 
-.data      0    000185be    0000000a     UNINITIALIZED
-                  000185be    00000002     rts2800_fpu64_eabi.lib : _lock.c.obj (.data:_lock)
-                  000185c0    00000006                            : exit.c.obj (.data)
-                  000185c6    00000002                            : _lock.c.obj (.data:_unlock)
+.data      0    00018610    0000000a     UNINITIALIZED
+                  00018610    00000006     rts2800_fpu64_eabi.lib : exit.c.obj (.data)
+                  00018616    00000002                            : _lock.c.obj (.data:_lock)
+                  00018618    00000002                            : _lock.c.obj (.data:_unlock)
 
 MSGRAM_CPU1_TO_CPU2 
 *          0    0003a000    00000088     UNINITIALIZED
@@ -122,9 +124,9 @@ MODULE SUMMARY
        Module                        code   ro data   rw data
        ------                        ----   -------   -------
     .\
-       ipc_ex1_basic_c28x2.obj       290    0         4      
+       ipc_ex1_basic_c28x2.obj       362    0         6      
     +--+-----------------------------+------+---------+---------+
-       Total:                        290    0         4      
+       Total:                        362    0         6      
                                                              
     .\device\
        device.obj                    448    0         0      
@@ -138,32 +140,32 @@ MODULE SUMMARY
     +--+-----------------------------+------+---------+---------+
        Total:                        351    143       272    
                                                              
-    C:\ti\ccs2030\ccs\tools\compiler\ti-cgt-c2000_22.6.2.LTS\lib\rts2800_fpu64_eabi.lib
+    C:\ti\ccs2050\ccs\tools\compiler\ti-cgt-c2000_25.11.0.LTS\lib\rts2800_fpu64_eabi.lib
        exit.c.obj                    41     0         6      
        copy_decompress_lzss.c.obj    46     0         0      
        autoinit.c.obj                43     0         0      
-       memcpy.c.obj                  29     0         0      
+       memcpy.c.obj                  32     0         0      
        boot28.asm.obj                25     0         0      
+       args_main.c.obj               18     0         0      
        _lock.c.obj                   9      0         4      
        copy_zero_init.c.obj          13     0         0      
-       args_main.c.obj               12     0         0      
        copy_decompress_none.c.obj    8      0         0      
        pre_init.c.obj                2      0         0      
        startup.c.obj                 1      0         0      
     +--+-----------------------------+------+---------+---------+
-       Total:                        229    0         10     
+       Total:                        238    0         10     
                                                              
        Stack:                        0      0         1016   
        Linker Generated:             0      27        0      
     +--+-----------------------------+------+---------+---------+
-       Grand Total:                  1328   170       1302   
+       Grand Total:                  1409   170       1304   
 
 
 LINKER GENERATED COPY TABLES
 
 __TI_cinit_table @ 000001c6 records: 2, size/record: 4, table size: 8
-	.data: load addr=000001b2, load size=00000009 bytes, run addr=000185be, run size=0000000a bytes, compression=lzss
-	.bss: load addr=000001c2, load size=00000004 bytes, run addr=000185c8, run size=00000004 bytes, compression=zero_init
+	.data: load addr=000001b2, load size=00000009 bytes, run addr=00018610, run size=0000000a bytes, compression=lzss
+	.bss: load addr=000001c2, load size=00000004 bytes, run addr=0001861a, run size=00000006 bytes, compression=zero_init
 
 
 LINKER GENERATED HANDLER TABLE
@@ -180,16 +182,16 @@ address     data page           name
 --------    ----------------    ----
 00000400      10 (00000400)     __stack
 
-0001857a     615 (00018540)     IPC_Instance
+000185cc     617 (000185c0)     IPC_Instance
 
-000185be     616 (00018580)     _lock
-
-000185c0     617 (000185c0)     __TI_enable_exit_profile_output
-000185c2     617 (000185c0)     __TI_cleanup_ptr
-000185c4     617 (000185c0)     __TI_dtors_ptr
-000185c6     617 (000185c0)     _unlock
-000185c8     617 (000185c0)     interrupt_run_2
-000185ca     617 (000185c0)     whileLoop_incs
+00018610     618 (00018600)     __TI_enable_exit_profile_output
+00018612     618 (00018600)     __TI_cleanup_ptr
+00018614     618 (00018600)     __TI_dtors_ptr
+00018616     618 (00018600)     _lock
+00018618     618 (00018600)     _unlock
+0001861a     618 (00018600)     interrupt_run_2
+0001861c     618 (00018600)     whileLoop_incs
+0001861e     618 (00018600)     readSpeed
 
 0003a000     e80 (0003a000)     IPC_CPU1_To_CPU2_PutBuffer
 
@@ -200,21 +202,21 @@ GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name
 
 page  address   name                             
 ----  -------   ----                             
-0     0001832b  C$$EXIT                          
+0     0001837f  C$$EXIT                          
 0     00018000  Device_enableAllPeripherals      
-0     00018526  Device_init                      
+0     00018577  Device_init                      
 0     0003b000  IPC_CPU1_To_CPU2_GetBuffer       
 0     0003a000  IPC_CPU1_To_CPU2_PutBuffer       
 0     00018192  IPC_ISR0                         
-0     0001857a  IPC_Instance                     
+0     000185cc  IPC_Instance                     
 0     00018214  IPC_readCommand                  
-0     00018379  IPC_registerInterrupt            
-0     00018405  Interrupt_defaultHandler         
+0     000183a8  IPC_registerInterrupt            
+0     00018450  Interrupt_defaultHandler         
 0     0001829b  Interrupt_enable                 
-0     000184ec  Interrupt_illegalOperationHandler
+0     0001853d  Interrupt_illegalOperationHandler
 0     0001825e  Interrupt_initModule             
-0     0001839a  Interrupt_initVectorTable        
-0     000184f6  Interrupt_nmiHandler             
+0     000183e9  Interrupt_initVectorTable        
+0     00018547  Interrupt_nmiHandler             
 0     000001c6  __TI_CINIT_Base                  
 0     000001ce  __TI_CINIT_Limit                 
 0     000001ce  __TI_CINIT_Warm                  
@@ -223,34 +225,35 @@ page  address   name
 0     000007f8  __TI_STACK_END                   
 abs   000003f8  __TI_STACK_SIZE                  
 0     00018300  __TI_auto_init_nobinit_nopinit   
-0     000185c2  __TI_cleanup_ptr                 
+0     00018612  __TI_cleanup_ptr                 
 0     000182d2  __TI_decompress_lzss             
-0     00018509  __TI_decompress_none             
-0     000185c4  __TI_dtors_ptr                   
-0     000185c0  __TI_enable_exit_profile_output  
+0     0001855a  __TI_decompress_none             
+0     00018614  __TI_dtors_ptr                   
+0     00018610  __TI_enable_exit_profile_output  
 abs   ffffffff  __TI_pprof_out_hndl              
 abs   ffffffff  __TI_prof_data_size              
 abs   ffffffff  __TI_prof_data_start             
-0     000184c8  __TI_zero_init_nomemset          
-n/a   UNDEFED   __c_args__                       
-0     00018519  __error__                        
+0     00018525  __TI_zero_init_nomemset          
+abs   ffffffff  __c_args__                       
+0     0001856a  __error__                        
 0     00000400  __stack                          
-0     000184d5  _args_main                       
-0     000183d5  _c_int00                         
-0     000185be  _lock                            
-0     00018508  _nop                             
-0     00018504  _register_lock                   
-0     00018500  _register_unlock                 
-0     0001852d  _system_post_cinit               
-0     0001852b  _system_pre_init                 
-0     000185c6  _unlock                          
-0     0001832b  abort                            
+0     0001849f  _args_main                       
+0     00018420  _c_int00                         
+0     00018616  _lock                            
+0     00018559  _nop                             
+0     00018555  _register_lock                   
+0     00018551  _register_unlock                 
+0     0001857e  _system_post_cinit               
+0     0001857c  _system_pre_init                 
+0     00018618  _unlock                          
+0     0001837f  abort                            
 0     00000000  code_start                       
-0     0001832d  exit                             
-0     000185c8  interrupt_run_2                  
-0     00018354  main                             
-0     000183b8  memcpy                           
-0     000185ca  whileLoop_incs                   
+0     00018381  exit                             
+0     0001861a  interrupt_run_2                  
+0     00018356  main                             
+0     000183c9  memcpy                           
+0     0001861e  readSpeed                        
+0     0001861c  whileLoop_incs                   
 
 
 GLOBAL SYMBOLS: SORTED BY Symbol Address 
@@ -272,41 +275,42 @@ page  address   name
 0     0001829b  Interrupt_enable                 
 0     000182d2  __TI_decompress_lzss             
 0     00018300  __TI_auto_init_nobinit_nopinit   
-0     0001832b  C$$EXIT                          
-0     0001832b  abort                            
-0     0001832d  exit                             
-0     00018354  main                             
-0     00018379  IPC_registerInterrupt            
-0     0001839a  Interrupt_initVectorTable        
-0     000183b8  memcpy                           
-0     000183d5  _c_int00                         
-0     00018405  Interrupt_defaultHandler         
-0     000184c8  __TI_zero_init_nomemset          
-0     000184d5  _args_main                       
-0     000184ec  Interrupt_illegalOperationHandler
-0     000184f6  Interrupt_nmiHandler             
-0     00018500  _register_unlock                 
-0     00018504  _register_lock                   
-0     00018508  _nop                             
-0     00018509  __TI_decompress_none             
-0     00018519  __error__                        
-0     00018526  Device_init                      
-0     0001852b  _system_pre_init                 
-0     0001852d  _system_post_cinit               
-0     0001857a  IPC_Instance                     
-0     000185be  _lock                            
-0     000185c0  __TI_enable_exit_profile_output  
-0     000185c2  __TI_cleanup_ptr                 
-0     000185c4  __TI_dtors_ptr                   
-0     000185c6  _unlock                          
-0     000185c8  interrupt_run_2                  
-0     000185ca  whileLoop_incs                   
+0     00018356  main                             
+0     0001837f  C$$EXIT                          
+0     0001837f  abort                            
+0     00018381  exit                             
+0     000183a8  IPC_registerInterrupt            
+0     000183c9  memcpy                           
+0     000183e9  Interrupt_initVectorTable        
+0     00018420  _c_int00                         
+0     00018450  Interrupt_defaultHandler         
+0     0001849f  _args_main                       
+0     00018525  __TI_zero_init_nomemset          
+0     0001853d  Interrupt_illegalOperationHandler
+0     00018547  Interrupt_nmiHandler             
+0     00018551  _register_unlock                 
+0     00018555  _register_lock                   
+0     00018559  _nop                             
+0     0001855a  __TI_decompress_none             
+0     0001856a  __error__                        
+0     00018577  Device_init                      
+0     0001857c  _system_pre_init                 
+0     0001857e  _system_post_cinit               
+0     000185cc  IPC_Instance                     
+0     00018610  __TI_enable_exit_profile_output  
+0     00018612  __TI_cleanup_ptr                 
+0     00018614  __TI_dtors_ptr                   
+0     00018616  _lock                            
+0     00018618  _unlock                          
+0     0001861a  interrupt_run_2                  
+0     0001861c  whileLoop_incs                   
+0     0001861e  readSpeed                        
 0     0003a000  IPC_CPU1_To_CPU2_PutBuffer       
 0     0003b000  IPC_CPU1_To_CPU2_GetBuffer       
 abs   000003f8  __TI_STACK_SIZE                  
 abs   ffffffff  __TI_pprof_out_hndl              
 abs   ffffffff  __TI_prof_data_size              
 abs   ffffffff  __TI_prof_data_start             
-n/a   UNDEFED   __c_args__                       
+abs   ffffffff  __c_args__                       
 
-[51 symbols]
+[52 symbols]

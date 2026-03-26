@@ -22,6 +22,7 @@
 // Included Files
 #include "driverlib.h"
 #include "device.h"
+#include "ipc_driver1.h"
 
 // Defines
 #define IPC_CMD_READ_MEM   0x1001
@@ -32,7 +33,10 @@
 
 
 #pragma DATA_SECTION(readData, "MSGRAM_CPU1_TO_CPU2")
+#pragma DATA_SECTION(CPU1_motor_vars_shared, "MSGRAM_CPU1_TO_CPU2")
 uint32_t readData[10];
+MOTOR_Vars_t CPU1_motor_vars = {0};
+MOTOR_Vars_t CPU1_motor_vars_shared = {0};
 
 uint32_t pass;
 uint8_t doneRun_1;
@@ -102,7 +106,12 @@ void main(void)
 
     // End of example. Loop forever
     doneRun_1 = 1;
-    while(1);
+
+    CPU1_motor_vars.speed_Hz=0.0;
+    while(1){
+        ipc_sendMotorInfo(IPC_DRIVER_CMD_UPDATED_ALL,&CPU1_motor_vars,&CPU1_motor_vars_shared,0);
+        CPU1_motor_vars.speed_Hz++;
+    }
 }
 
 

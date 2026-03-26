@@ -4,7 +4,7 @@
 
 SHELL = cmd.exe
 
-CG_TOOL_ROOT := C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS
+CG_TOOL_ROOT := C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS
 
 GEN_OPTS__FLAG := 
 GEN_CMDS__FLAG := 
@@ -131,9 +131,8 @@ all: $(OBJS) $(CMD_SRCS) $(LIB_SRCS) $(GEN_CMDS)
 
 # Tool invocations
 ipc_ex1_basic_c28x1.out: $(OBJS) $(CMD_SRCS) $(LIB_SRCS) $(GEN_CMDS)
-	@echo 'Building target: "$@"'
-	@echo 'Invoking: C2000 Linker'
-	"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/bin/cl2000" -v28 -ml -mt --cla_support=cla2 --float_support=fpu64 --tmu_support=tmu1 --vcu_support=vcrc -Ooff --define=RAM --define=DEBUG --define=CPU1 --diag_suppress=10063 --diag_warning=225 --diag_wrap=off --display_error_number --gen_func_subsections=on --abi=eabi -z -m"ipc_ex1_basic_c28x1.map" --heap_size=0x200 --stack_size=0x3F8 --warn_sections -i"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/lib" -i"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include" --reread_libs --diag_wrap=off --display_error_number --xml_link_info="ipc_ex1_basic_c28x1_linkInfo.xml" --entry_point=code_start --rom_model -o "ipc_ex1_basic_c28x1.out" $(ORDERED_OBJS)
+	@echo 'C2000 Linker - building target: "$@"'
+	"C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/bin/cl2000" -v28 -ml -mt --cla_support=cla2 --float_support=fpu64 --tmu_support=tmu1 --vcu_support=vcrc -Ooff --define=RAM --define=DEBUG --define=CPU1 --diag_suppress=10063 --diag_warning=225 --diag_wrap=off --display_error_number --gen_func_subsections=on --abi=eabi -z -m"ipc_ex1_basic_c28x1.map" --heap_size=0x200 --stack_size=0x3F8 --warn_sections -i"C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/lib" -i"C:/ti/ccs2050/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include" --reread_libs --diag_wrap=off --display_error_number --xml_link_info="ipc_ex1_basic_c28x1_linkInfo.xml" --entry_point=code_start --rom_model -o "ipc_ex1_basic_c28x1.out" $(ORDERED_OBJS)
 	@echo 'Finished building target: "$@"'
 	@echo ' '
 
@@ -143,7 +142,6 @@ clean:
 	-$(RM) "ipc_ex1_basic_c28x1.obj" "device\device.obj" "device\f28p65x_codestartbranch.obj" 
 	-$(RM) "ipc_ex1_basic_c28x1.d" "device\device.d" 
 	-$(RM) "device\f28p65x_codestartbranch.d" 
-	-@echo 'Finished clean'
 	-@echo ' '
 
 .PHONY: all clean dependents
